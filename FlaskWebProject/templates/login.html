@@ -1,0 +1,41 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="form-container">
+    <h1 style="text-align: center; margin-bottom: 0.5rem;">Welcome Back</h1>
+    <p style="text-align: center; color: var(--text-muted); margin-bottom: 2.5rem;">Sign in to manage your articles</p>
+
+    <form action="" method="post" novalidate>
+        {{ form.hidden_tag() }}
+        <div style="margin-bottom: 1.5rem;">
+            {{ form.username.label(style="display: block; font-weight: 500;") }}
+            {{ form.username(placeholder="Enter username") }}
+            {% for error in form.username.errors %}
+            <span style="color: #ef4444; font-size: 0.8rem;">[{{ error }}]</span>
+            {% endfor %}
+        </div>
+        <div style="margin-bottom: 1.5rem;">
+            {{ form.password.label(style="display: block; font-weight: 500;") }}
+            {{ form.password(placeholder="Enter password") }}
+            {% for error in form.password.errors %}
+            <span style="color: #ef4444; font-size: 0.8rem;">[{{ error }}]</span>
+            {% endfor %}
+        </div>
+        <div style="margin-bottom: 2rem; display: flex; align-items: center; gap: 8px;">
+            {{ form.remember_me() }} {{ form.remember_me.label(style="margin:0;") }}
+        </div>
+        <p>{{ form.submit(class="btn-primary", style="width: 100%; padding: 1rem;") }}</p>
+    </form>
+
+    <div style="display: flex; align-items: center; gap: 1rem; margin: 2rem 0; color: var(--text-muted);">
+        <div style="flex: 1; height: 1px; background: var(--border);"></div>
+        <span>OR</span>
+        <div style="flex: 1; height: 1px; background: var(--border);"></div>
+    </div>
+
+    <a href="{{ auth_url }}" class="ms-login-btn">
+        <svg class="ms-logo" viewBox="0 0 21 21" xmlns="http://www.w3.org/2000/svg"><rect x="1" y="1" width="9" height="9" fill="#f25022"/><rect x="11" y="1" width="9" height="9" fill="#7fbb00"/><rect x="1" y="11" width="9" height="9" fill="#00a4ef"/><rect x="11" y="11" width="9" height="9" fill="#ffb900"/></svg>
+        Sign in with Microsoft
+    </a>
+</div>
+{% endblock %}

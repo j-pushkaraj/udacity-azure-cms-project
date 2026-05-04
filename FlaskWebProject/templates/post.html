@@ -1,0 +1,42 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="form-container" style="max-width: 800px;">
+    <h1>{{ title }}</h1>
+    
+    <form action="" method="post" enctype="multipart/form-data">
+        {{ form.hidden_tag() }}
+        
+        <div style="margin-bottom: 2rem;">
+            {{ form.title.label(style="display: block; font-weight: 600; margin-bottom: 0.5rem;") }}
+            {{ form.title(placeholder="Enter a catchy title") }}
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+            {{ form.subtitle.label(style="display: block; font-weight: 600; margin-bottom: 0.5rem;") }}
+            {{ form.subtitle(placeholder="Enter a subtitle") }}
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+            {{ form.author.label(style="display: block; font-weight: 600; margin-bottom: 0.5rem;") }}
+            {{ form.author(placeholder="Author name") }}
+        </div>
+
+        <div style="margin-bottom: 2rem;">
+            {{ form.body.label(style="display: block; font-weight: 600; margin-bottom: 0.5rem;") }}
+            {{ form.body(rows=10, style="resize: vertical; min-height: 200px;") }}
+        </div>
+
+        <div style="margin-bottom: 3rem; padding: 2rem; background: var(--glass); border: 1px dashed var(--border); border-radius: 12px; text-align: center;">
+            {{ form.image_path.label(style="display: block; font-weight: 600; margin-bottom: 1rem;") }}
+            <div style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 1rem;">Upload a .jpg or .png image for your article</div>
+            {{ form.image_path() }}
+        </div>
+
+        <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+            <a href="{{ url_for('home') }}" style="padding: 0.6rem 1.5rem; text-decoration: none; color: var(--text-muted); font-weight: 600;">Cancel</a>
+            {{ form.submit(class="btn-primary", style="padding: 0.6rem 2rem;") }}
+        </div>
+    </form>
+</div>
+{% endblock %}

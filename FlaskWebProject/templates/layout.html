@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }} - Article CMS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="/static/content/site.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <a class="navbar-brand" href="/">Article CMS</a>
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            {% if current_user.is_authenticated %}
+            <li><a href="{{ url_for('new_post') }}">Create Post</a></li>
+            <li><a href="{{ url_for('logout') }}" class="btn-primary">Logout</a></li>
+            {% else %}
+            <li><a href="{{ url_for('login') }}" class="btn-primary">Login</a></li>
+            {% endif %}
+        </ul>
+    </nav>
+
+    <main class="container">
+        {% with messages = get_flashed_messages() %}
+        {% if messages %}
+        <div class="alert">
+            {% for message in messages %}
+            <div>{{ message }}</div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% endwith %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="container" style="text-align: center; color: var(--text-muted); font-size: 0.9rem; margin-top: 4rem;">
+        <p>&copy; 2026 - Article CMS Azure Deployment</p>
+    </footer>
+
+    <script src="/static/scripts/jquery-1.10.2.js"></script>
+    {% block scripts %}{% endblock %}
+</body>
+</html>
