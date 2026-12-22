@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0284c7,100:38bdf8&height=210&section=header&text=Azure%20Article%20CMS&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud-Native%20Flask%20CMS%20with%20Entra%20ID%2C%20Azure%20SQL%20%26%20Blob%20Storage&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Azure Article CMS Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0284c7,100:38bdf8&height=210&section=header&text=Azure%20Article%20CMS&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud-Native%20Flask%20CMS%20with%20Entra%20ID%2C%20Azure%20SQL%20and%20Blob%20Storage&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Azure Article CMS Banner" />
 
   <br/>
 
