@@ -65,14 +65,14 @@ Beyond core CRUD workflows, the platform incorporates stand-out production enhan
 
 ```mermaid
 flowchart LR
-    User["Authenticated User Browser"] -->|"HTTPS / TLS"| AppSvc["Azure App Service (Gunicorn + Flask 2.2.5)"]
+    User["Authenticated User Browser"] -->|HTTPS / TLS| AppSvc["Azure App Service (Gunicorn + Flask 2.2.5)"]
     User -. "OAuth 2.0 Sign-In (/getAToken)" .-> Entra["Microsoft Entra ID (MSAL Multi-Tenant)"]
     Entra -. "ID Token Claims + Access Token" .-> AppSvc
 
-    AppSvc -->|"SQLAlchemy + pymssql (Port 1433)"| AzureSQL[("Azure SQL Database (USERS & POSTS)")]
-    AppSvc -->|"BlockBlobService (Upload / Delete)"| Blob[("Azure Blob Storage (images container)")]
-    User -->|"Direct Image CDN Fetch"| Blob
-    AppSvc -->|"Gunicorn Logger"| Logs["Azure App Service Log Stream"]
+    AppSvc -->|SQLAlchemy + pymssql - Port 1433| AzureSQL[("Azure SQL Database - USERS & POSTS")]
+    AppSvc -->|BlockBlobService - Upload / Delete| Blob[("Azure Blob Storage - images container")]
+    User -->|Direct Image CDN Fetch| Blob
+    AppSvc -->|Gunicorn Logger| Logs["Azure App Service Log Stream"]
 
     style User fill:#0c4a6e,stroke:#38bdf8,stroke-width:2px,color:#ffffff
     style AppSvc fill:#0284c7,stroke:#7dd3fc,stroke-width:2px,color:#ffffff
