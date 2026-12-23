@@ -1,23 +1,27 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=Azure%20Article%20CMS&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=Cloud-Native%20Flask%20CMS%20with%20Entra%20ID,%20Azure%20SQL%20and%20Blob%20Storage&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="Azure Article CMS Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0284c7,100:38bdf8&height=210&section=header&text=Azure%20Article%20CMS&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud-Native%20Flask%20CMS%20with%20Entra%20ID%2C%20Azure%20SQL%20and%20Blob%20Storage&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="Azure Article CMS Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=34&lines=Cloud-Native+Flask+CMS+Deployed+on+Microsoft+Azure+App+Service;Microsoft+Entra+ID+OAuth+2.0+SSO+with+MSAL+Auto-Provisioning;Azure+SQL+Persistence+and+Azure+Blob+Storage+Media+Pipeline" alt="Animated Highlights" />
+  </p>
+
 
   <br/>
 
   <!-- Tech Stack Badges -->
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python 3.10" /></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-2.2.5-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask 2.2.5" /></a>
-  <a href="https://azure.microsoft.com/en-us/products/app-service"><img src="https://img.shields.io/badge/Azure_App_Service-PaaS-1E293B?logo=microsoftazure&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Azure App Service" /></a>
-  <a href="https://azure.microsoft.com/en-us/products/azure-sql/database"><img src="https://img.shields.io/badge/Azure_SQL-SQLAlchemy_2.0-1E293B?logo=microsoftsqlserver&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Azure SQL" /></a>
-  <a href="https://azure.microsoft.com/en-us/products/storage/blobs"><img src="https://img.shields.io/badge/Azure_Blob-Media_Storage-1E293B?logo=microsoftazure&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Azure Blob Storage" /></a>
-  <a href="https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"><img src="https://img.shields.io/badge/Microsoft_Entra_ID-OAuth_2.0_MSAL-1E293B?logo=microsoft&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Microsoft Entra ID" /></a>
+  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10" /></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://img.shields.io/badge/Flask-2.2.5-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask 2.2.5" /></a>
+  <a href="https://azure.microsoft.com/en-us/products/app-service"><img src="https://img.shields.io/badge/Azure_App_Service-PaaS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure App Service" /></a>
+  <a href="https://azure.microsoft.com/en-us/products/azure-sql/database"><img src="https://img.shields.io/badge/Azure_SQL-SQLAlchemy_2.0-0284c7?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Azure SQL" /></a>
+  <a href="https://azure.microsoft.com/en-us/products/storage/blobs"><img src="https://img.shields.io/badge/Azure_Blob-Media_Storage-38bdf8?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Blob Storage" /></a>
+  <a href="https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"><img src="https://img.shields.io/badge/Microsoft_Entra_ID-OAuth_2.0_MSAL-0c4a6e?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Entra ID" /></a>
 
   <br/>
 
   <!-- GitHub Dynamic Badges -->
-  <a href="https://github.com/j-pushkaraj/udacity-azure-cms-project/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/udacity-azure-cms-project?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" /></a>
-  <a href="https://github.com/j-pushkaraj/udacity-azure-cms-project/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/udacity-azure-cms-project?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" /></a>
-  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/udacity-azure-cms-project?logo=files&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Repo Size" />
-  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/udacity-azure-cms-project?logo=git&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="Last Commit" />
+  <a href="https://github.com/j-pushkaraj/udacity-azure-cms-project/stargazers"><img src="https://img.shields.io/github/stars/j-pushkaraj/udacity-azure-cms-project?style=for-the-badge&color=0284c7&logo=github" alt="GitHub Stars" /></a>
+  <a href="https://github.com/j-pushkaraj/udacity-azure-cms-project/network/members"><img src="https://img.shields.io/github/forks/j-pushkaraj/udacity-azure-cms-project?style=for-the-badge&color=38bdf8&logo=github" alt="GitHub Forks" /></a>
+  <img src="https://img.shields.io/github/repo-size/j-pushkaraj/udacity-azure-cms-project?style=for-the-badge&color=0c4a6e&logo=files&logoColor=white" alt="Repo Size" />
+  <img src="https://img.shields.io/github/last-commit/j-pushkaraj/udacity-azure-cms-project?style=for-the-badge&color=0369a1&logo=git&logoColor=white" alt="Last Commit" />
 
   <br/><br/>
 
@@ -34,11 +38,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Executive Overview
+## 🌟 Executive Overview
 
 **Azure Article CMS** is a full-stack, cloud-native Content Management System engineered with **Python, Flask, and SQLAlchemy** and deployed end-to-end on **Microsoft Azure**. It combines a sleek dark-mode **Glassmorphism UI** with enterprise-grade **Microsoft Entra ID (OAuth 2.0 / MSAL)** single sign-on, persistent article metadata in **Azure SQL Database**, and scalable image hosting on **Azure Blob Storage**.
 
@@ -47,11 +51,11 @@ Beyond core CRUD workflows, the platform incorporates stand-out production enhan
 > 🌐 **Azure App Service Deployment:** [`https://udacity-cms-app-1777880114.azurewebsites.net/`](https://udacity-cms-app-1777880114.azurewebsites.net/)
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features Matrix
+## ✨ Key Features Matrix
 
 | Domain | Capability | Implementation Highlights |
 | :--- | :--- | :--- |
@@ -63,11 +67,11 @@ Beyond core CRUD workflows, the platform incorporates stand-out production enhan
 | 📜 **Real-Time Audit Logging** | Gunicorn & Azure Log Stream | Emits structured `login successful` and `login failed` events into Azure App Service Runtime Log Stream for security auditing |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## Microsoft Azure Cloud Architecture
+## 🏗️ Microsoft Azure Cloud Architecture
 
 ```mermaid
 flowchart LR
@@ -80,12 +84,12 @@ flowchart LR
     User -->|Direct Image CDN Fetch| Blob
     AppSvc -->|Gunicorn Logger| Logs["Azure App Service Log Stream"]
 
-    style User fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style AppSvc fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style Entra fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style AzureSQL fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style Blob fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style Logs fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
+    style User fill:#0c4a6e,stroke:#38bdf8,stroke-width:2px,color:#ffffff
+    style AppSvc fill:#0284c7,stroke:#7dd3fc,stroke-width:2px,color:#ffffff
+    style Entra fill:#0369a1,stroke:#38bdf8,stroke-width:2px,color:#ffffff
+    style AzureSQL fill:#075985,stroke:#bae6fd,stroke-width:2px,color:#ffffff
+    style Blob fill:#0ea5e9,stroke:#e0f2fe,stroke-width:2px,color:#ffffff
+    style Logs fill:#1e293b,stroke:#38bdf8,stroke-width:2px,color:#ffffff
 ```
 
 ### Deployment Decision Summary (App Service vs. VM — [`WRITEUP.md`](WRITEUP.md))
@@ -98,11 +102,11 @@ flowchart LR
 | **When to Reconsider** | Ideal up to 14 GB RAM / 4 vCPUs | Shift to VMs only for heavy custom compute or OS-level dependencies |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="screenshots"></a>
-## Live Application & Azure Portal Showcase
+## 📸 Live Application & Azure Portal Showcase
 
 ### Application UI (Deployed on Azure App Service)
 
@@ -136,11 +140,11 @@ flowchart LR
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="routes"></a>
-## Application Routes & Database Schema
+## 📡 Application Routes & Database Schema
 
 ### Flask Route Reference (`FlaskWebProject/views.py`)
 
@@ -160,28 +164,28 @@ flowchart LR
 - **`POSTS`**: `id (PK)`, `title (VARCHAR 150)`, `subtitle (VARCHAR 150)`, `author (VARCHAR 75)`, `body (VARCHAR MAX)`, `image_path (VARCHAR 100)`, `timestamp (DATETIME)`, `user_id (FK -> USERS.id)`
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Backend** | ![Flask](https://img.shields.io/badge/Flask-2.2.5-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Python 3.10 web framework, routing, sessions, and Jinja2 templating |
-| **ORM & Forms** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-Flask--WTF_1.2.1-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Declarative models, CSRF-protected forms, and file upload validation |
-| **Identity & Auth** | ![MSAL](https://img.shields.io/badge/MSAL_1.25.0-Flask--Login_0.6.3-1E293B?logo=microsoft&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Microsoft Entra ID OAuth 2.0 token acquisition & session management |
-| **Database** | ![Azure SQL](https://img.shields.io/badge/Azure_SQL-pymssql_2.2.11-1E293B?logo=microsoftsqlserver&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Managed relational MSSQL database in Azure |
-| **Object Storage** | ![Azure Blob](https://img.shields.io/badge/Azure_Blob-azure--storage_0.36.0-1E293B?logo=microsoftazure&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Scalable cloud image hosting for article media |
-| **Cloud Hosting** | ![App Service](https://img.shields.io/badge/Azure_App_Service-Gunicorn-1E293B?logo=microsoftazure&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Managed Linux PaaS runtime with built-in TLS and Log Stream |
-| **Frontend** | ![HTML5 CSS3](https://img.shields.io/badge/HTML5-CSS3_Glassmorphism-1E293B?logo=html5&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Dark-mode responsive layout, Bootstrap, and jQuery |
+| **Backend** | ![Flask](https://img.shields.io/badge/Flask-2.2.5-000000?style=flat-square&logo=flask&logoColor=white) | Python 3.10 web framework, routing, sessions, and Jinja2 templating |
+| **ORM & Forms** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy_2.0-Flask--WTF_1.2.1-0284c7?style=flat-square&logo=python&logoColor=white) | Declarative models, CSRF-protected forms, and file upload validation |
+| **Identity & Auth** | ![MSAL](https://img.shields.io/badge/MSAL_1.25.0-Flask--Login_0.6.3-0c4a6e?style=flat-square&logo=microsoft&logoColor=white) | Microsoft Entra ID OAuth 2.0 token acquisition & session management |
+| **Database** | ![Azure SQL](https://img.shields.io/badge/Azure_SQL-pymssql_2.2.11-0078D4?style=flat-square&logo=microsoftsqlserver&logoColor=white) | Managed relational MSSQL database in Azure |
+| **Object Storage** | ![Azure Blob](https://img.shields.io/badge/Azure_Blob-azure--storage_0.36.0-38bdf8?style=flat-square&logo=microsoftazure&logoColor=white) | Scalable cloud image hosting for article media |
+| **Cloud Hosting** | ![App Service](https://img.shields.io/badge/Azure_App_Service-Gunicorn-0078D4?style=flat-square&logo=microsoftazure&logoColor=white) | Managed Linux PaaS runtime with built-in TLS and Log Stream |
+| **Frontend** | ![HTML5 CSS3](https://img.shields.io/badge/HTML5-CSS3_Glassmorphism-E34F26?style=flat-square&logo=html5&logoColor=white) | Dark-mode responsive layout, Bootstrap, and jQuery |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python 3.10+**
@@ -225,11 +229,11 @@ python application.py
 Open **`https://localhost:5555`** (ensure `https://localhost:5555/getAToken` is registered as a Redirect URI in Microsoft Entra ID).
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 udacity-azure-cms-project/
@@ -253,20 +257,20 @@ udacity-azure-cms-project/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author & License
+## 👤 Author & License
 
 <div align="center">
 
 Crafted with ❤️ by **[Pushkaraj Joshi](https://github.com/j-pushkaraj)**
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0)](https://github.com/j-pushkaraj)
+[![GitHub Profile](https://img.shields.io/badge/GitHub-j--pushkaraj-0284c7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/j-pushkaraj)
 
 Licensed under the terms in [`LICENSE`](LICENSE).
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c4a6e,50:0284c7,100:38bdf8&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
